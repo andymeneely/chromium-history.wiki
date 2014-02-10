@@ -9,6 +9,8 @@ Dependencies
 
 Setup
 -----
+
+### On OS X:
 Clone this repo into a local directory. Once completed open a terminal in the root of the newly cloned repo. 
 run:
 ```
