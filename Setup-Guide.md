@@ -13,7 +13,7 @@ run:
 sudo bundle install
 ```
 
-Open the file chromium-history/config/database.yml.defualt and chromium-history/config/database.yml
+Open the file chromium-history/config/database.yml.defualt and copy over its contents to chromium-history/config/database.yml
 
 run:
 ```
