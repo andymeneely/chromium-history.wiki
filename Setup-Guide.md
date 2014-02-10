@@ -7,6 +7,8 @@ Dependencies
 2. [Postgresql](http://www.postgresql.org/) `brew install postgresql`
 3. `sudo gem install bundler`
 
+Setup
+-----
 Clone this repo into a local directory. Once completed open a terminal in the root of the newly cloned repo. 
 run:
 ```
