@@ -1,1 +1,1 @@
-[Local Dev Setup Guide] (https://github.com/andymeneely/chromium-history/wiki/Setup-Guide)
+Blog Entries for CREU - Fall 2015
