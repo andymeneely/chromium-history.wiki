@@ -1,0 +1,1 @@
+Understanding code written by many other developers is often a challenge within itself, but then being asked to refactor their code to structure it into a more efficient solution is where the true challenge lies.
