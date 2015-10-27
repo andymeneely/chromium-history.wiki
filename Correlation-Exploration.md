@@ -1,4 +1,4 @@
 This week Kayla and I began creating a ruby class called DevAnalysis, we are using a handy library called RinRuby. This library allows us to use the statistical power of R within the environment of data we have in ruby. Kayla and I have both never programmed in R, so this is our first exposure to the language. 
 We are using DevAnalysis to look for correlations between attributes in our developer_snapshots table. We are checking for correlations in sheriff hours, centrality, betweenness, and developer degree. 
 
-Results soon to come!
+Results so far were that there is no correlation between sheriff hours and centrality, betweeness, nor degree. After looking at the data again, we think this is due to the large amount of zeros for sheriff hours. To get around this we are going to try two different approaches, looking for correlation only in non-zero sheriff hours, and using a 1/0 wilcox correlation. 
