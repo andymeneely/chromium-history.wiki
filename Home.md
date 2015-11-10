@@ -31,7 +31,7 @@ Blog Entries for CREU - Fall 2015
 * [2015-12-01](2015-12-01) -Samantha
 * [2015-11-24](2015-11-24) -Kayla
 * [2015-11-17](2015-11-17) -Samantha
-* [2015-11-10](2015-11-10) -Kayla
+* 11/10/2015 - [Correlation Exploration](https://github.com/andymeneely/chromium-history/wiki/Search-and-Discover)
 * [2015-11-03](2015-11-03) -Samantha
 
 
