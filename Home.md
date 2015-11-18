@@ -32,8 +32,7 @@ Blog Entries for CREU - Fall 2015
 * [2015-11-24](2015-11-24) -Kayla
 * [2015-11-17](2015-11-17) -Samantha
 * [2015-11-10](2015-11-10) -Kayla
-* [2015-11-03](2015-11-03) -Samantha
-
+* 11/03/2015 - [New Correlations](https://github.com/andymeneely/chromium-history/wiki/New-Metric) -Samantha
 * 11/10/2015 - [Search and Discover](https://github.com/andymeneely/chromium-history/wiki/Search-and-Discover)
 * 10/22/2015 - [Correlation Exploration](https://github.com/andymeneely/chromium-history/wiki/Correlation-Exploration)
 * 10/22/2015 - [The Refactor Challenge](https://github.com/andymeneely/chromium-history/wiki/The-Refactor-Challenge)
