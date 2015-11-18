@@ -32,11 +32,11 @@ Blog Entries for CREU - Fall 2015
 * [2015-11-24](2015-11-24) -Kayla
 * [2015-11-17](2015-11-17) -Samantha
 * [2015-11-10](2015-11-10) -Kayla
-* 11/03/2015 - [New Correlations](https://github.com/andymeneely/chromium-history/wiki/New-Metric) -Samantha
-* 11/10/2015 - [Search and Discover](https://github.com/andymeneely/chromium-history/wiki/Search-and-Discover)
-* 10/22/2015 - [Correlation Exploration](https://github.com/andymeneely/chromium-history/wiki/Correlation-Exploration)
-* 10/22/2015 - [The Refactor Challenge](https://github.com/andymeneely/chromium-history/wiki/The-Refactor-Challenge)
-* 10/9/2015 - [Sheriffs and Centrality Update](https://github.com/andymeneely/chromium-history/wiki/Sheriffs-and-Centrality-Update)
-* 10/9/2015 - [Getting to Know a Big Project](https://github.com/andymeneely/chromium-history/wiki/Getting-to-Know-a-Big-Project)
-* 10/9/2015 - [Introduction to Kayla Nussbaum](https://github.com/andymeneely/chromium-history/wiki/Kayla-Nussbaum-Introduction)
-* 10/9/2015 - [Introduction to Samantha Oxley](https://github.com/andymeneely/chromium-history/wiki/Samantha-Oxley-Introduction)
+* 11/03/2015 - [New Correlations](https://github.com/andymeneely/chromium-history/wiki/New-Metric) - Samantha
+* 11/10/2015 - [Search and Discover](https://github.com/andymeneely/chromium-history/wiki/Search-and-Discover) - Kayla
+* 10/22/2015 - [Correlation Exploration](https://github.com/andymeneely/chromium-history/wiki/Correlation-Exploration) - Samantha
+* 10/22/2015 - [The Refactor Challenge](https://github.com/andymeneely/chromium-history/wiki/The-Refactor-Challenge) - Kayla
+* 10/9/2015 - [Sheriffs and Centrality Update](https://github.com/andymeneely/chromium-history/wiki/Sheriffs-and-Centrality-Update) - Samantha
+* 10/9/2015 - [Getting to Know a Big Project](https://github.com/andymeneely/chromium-history/wiki/Getting-to-Know-a-Big-Project) - Kayla
+* 10/9/2015 - [Introduction to Kayla Nussbaum](https://github.com/andymeneely/chromium-history/wiki/Kayla-Nussbaum-Introduction) - Kayla
+* 10/9/2015 - [Introduction to Samantha Oxley](https://github.com/andymeneely/chromium-history/wiki/Samantha-Oxley-Introduction) - Samantha
