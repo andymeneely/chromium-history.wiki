@@ -1,0 +1,1 @@
+This week we met to discuss the implementation of the previous week's goals. 
