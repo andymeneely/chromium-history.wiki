@@ -1,1 +1,1 @@
-This week we met to discuss the implementation of the previous week's goals. 
+This week we met to discuss the implementation of the previous week's goals. I recieved feedback from Professor Meneely about my work thus far and how to make sure the new metric is accurate. We also discussed work that is being done on a related project and how we can use the new metric to help that investigation.
