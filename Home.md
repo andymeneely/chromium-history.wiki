@@ -24,7 +24,7 @@ Blog Entries for CREU - Fall 2015
 * [2015-12-29](2015-12-29) -Samantha
 * [2015-12-22](2015-12-22) -Kayla
 * [2015-12-15](2015-12-15) -Samantha
-* [2015-12-08](2015-12-08) -Kayla
+* 12/08/2015 - [Manual Investigation](https://github.com/andymeneely/chromium-history/wiki/Manual-Investigation) -Kayla 
 * 12/02/2015 - [New Correlation: RESULTS](https://github.com/andymeneely/chromium-history/wiki/New-Correlation-Results) -Samantha 
 * 11/24/2015 - [Brief pre-thanksgiving meeting](https://github.com/andymeneely/chromium-history/wiki/Brief-pre-thanksgiving-meeting) - Samantha
 * 11/17/2015 - [New Metric for Developers](https://github.com/andymeneely/chromium-history/wiki/New-Metric-for-Developer) - Samantha
