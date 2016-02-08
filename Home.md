@@ -1,6 +1,6 @@
 Blog Entries for CREU - Fall 2015
 
-* 2/10/2016 - [Back from Break Hacking](https://github.com/andymeneely/chromium-history/wiki/Back-from-Break-Hacking) - Kayla
+* 2/10/2016 - [Back-from-Break Hacking](https://github.com/andymeneely/chromium-history/wiki/Back-from-Break-Hacking) - Kayla
 * 2/01/2016 - [](https://github.com/andymeneely/chromium-history/wiki/) - Samantha
 * 2/01/2016 - [Nathan Evans](https://github.com/andymeneely/chromium-history/wiki/Nathan-Evans) - Nathan
 * 12/08/2015 - [Manual Investigation](https://github.com/andymeneely/chromium-history/wiki/Manual-Investigation) - Kayla 
