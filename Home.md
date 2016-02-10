@@ -1,5 +1,18 @@
 Blog Entries for CREU - Fall 2015
 
+* 2016-05-11 - Sam
+* 2016-05-04 - Nathan
+* 2016-04-27 - Kayla
+* 2016-04-20 - Sam
+* 2016-04-13 - Nathan
+* 2016-04-06 - Kayla
+* 2016-03-30 - Sam
+* 2016-03-23 - Nathan
+* 2016-03-16 - Kayla
+* 2016-03-09 - Sam
+* 2016-03-02 - Nathan
+* 2016-02-24 - Kayla
+* 2016-02-17 - Sam
 * 2/10/2016 - [Back-from-Break Hacking](https://github.com/andymeneely/chromium-history/wiki/Back-from-Break-Hacking) - Kayla
 * 2/01/2016 - [Post Break Update](https://github.com/andymeneely/chromium-history/wiki/Post-Break-Update) - Samantha
 * 2/01/2016 - [Nathan Evans](https://github.com/andymeneely/chromium-history/wiki/Nathan-Evans) - Nathan
