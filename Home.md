@@ -1,4 +1,4 @@
-Blog Entries for CREU - Fall 2015
+Blog Entries for CREU - Fall 2015 and Spring 2016
 
 * 05/11/2016 - Sam
 * 05/04/2016 - Nathan
