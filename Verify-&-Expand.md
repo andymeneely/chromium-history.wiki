@@ -1,0 +1,3 @@
+The last week I have been working on verifying and expanding our inquiry into "missed vulnerabilities". Since we are defining this concept from scratch, I am working on coming up with several implementations of the query that tell us slightly different things. By defining "missed vulnerabilities" in a variety of ways and comparing them, we will be able to trust the metric. 
+
+It is challenging because the queries we are writing for this metric are very complex, and mistakes are easily made. Dr. Meneely and I are also verifying that each query we write is giving us the information we intend. 
