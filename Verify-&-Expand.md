@@ -4,4 +4,10 @@ It is challenging because the queries we are writing for this metric are very co
 
 We have added a direct count for "fixed vulnerabilities" where we are counting how many vulnerabilities a developer has owned a code review that fixed a vulnerability. 
 
-SQL``` SELECT cvenum_id, issue, owner_id, created, commits.commit_hash, author_id, created_at FROM code_reviews INNER JOIN code_reviews_cvenums ON code_reviews.issue = code_reviews_cvenums.code_review_id INNER JOIN commits ON commits.commit_hash = code_reviews.commit_hash WHERE created >= '" + earlyBoundary + "' AND created < '" + lateBoundary + "' ORDER BY cvenum_id, issue desc ```
+```sql 
+SELECT cvenum_id, issue, owner_id, created, commits.commit_hash, author_id, created_at 
+    FROM code_reviews 
+    INNER JOIN code_reviews_cvenums ON code_reviews.issue = code_reviews_cvenums.code_review_id 
+    INNER JOIN commits ON commits.commit_hash = code_reviews.commit_hash    
+    WHERE created >= '" + earlyBoundary + "' AND created < '" + lateBoundary + "' 
+    ORDER BY cvenum_id, issue desc ```
