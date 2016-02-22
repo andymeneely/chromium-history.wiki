@@ -2,7 +2,7 @@ The last week I have been working on verifying and expanding our inquiry into "m
 
 It is challenging because the queries we are writing for this metric are very complex, and mistakes are easily made. Dr. Meneely and I are also verifying that each query we write is giving us the information we intend. 
 
-We have added a direct count for "fixed vulnerabilities" where we are counting how many vulnerabilities a developer has owned a code review that fixed a vulnerability. 
+We have added a direct count for "fixed vulnerabilities" where we are counting how many vulnerabilities a developer has owned a code review that fixed a vulnerability. Since we are now going for metrics of 'blaming' developers in a sense, it is logical to give them credit for the fixes they are involved in as well.
 
 ```sql 
 SELECT cvenum_id, issue, owner_id, created, commits.commit_hash, author_id, created_at 
