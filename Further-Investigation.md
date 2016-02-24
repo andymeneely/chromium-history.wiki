@@ -6,4 +6,6 @@ My attention has been diverted into a more critical, investigating approach. I s
     ON (c.commit_hash=cf.commit_hash) 
     WHERE author_id = [dev_id];
 `
+
+
 Nathan has been assisting me in my issue by manually searching for interesting developers based on their betweenness and closeness metric values. I have been working with his developers and plan to see how this correlation changes over certain time frames.
