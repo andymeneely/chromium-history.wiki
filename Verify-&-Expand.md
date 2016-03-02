@@ -5,10 +5,19 @@ It is challenging because the queries we are writing for this metric are very co
 We have also added a direct count for "fixed vulnerabilities" where we are counting how many times a developer has owned a code review that fixed a vulnerability. We will also count how many times a developer participated on a code review that fixed a vulnerability. Since we are now going for metrics of 'blaming' developers in a sense, it is logical to give them credit for the fixes they are involved in as well.
 
 ```sql 
-SELECT cvenum_id, issue, owner_id, created, commits.commit_hash, author_id, created_at 
+SELECT cvenum_id, issue, owner_id, created
     FROM code_reviews 
     INNER JOIN code_reviews_cvenums ON code_reviews.issue = code_reviews_cvenums.code_review_id 
-    INNER JOIN commits ON commits.commit_hash = code_reviews.commit_hash    
-    WHERE created >= '" + earlyBoundary + "' AND created < '" + lateBoundary + "' 
-    ORDER BY cvenum_id, issue desc 
+    WHERE created >= '2008-01-01 00:00:00' AND created < '2010-01-01 00:00:00' 
+    ORDER BY cvenum_id, issue desc;
+```
+We also are counting the participations on fixes
+
+```sql
+SELECT cvenum_id, code_reviews.issue, code_reviews.owner_id, dev_id, created, review_date 
+    FROM code_reviews 
+    INNER JOIN code_reviews_cvenums ON code_reviews.issue = code_reviews_cvenums.code_review_id 
+    INNER JOIN participants ON code_reviews.issue = participants.issue
+    WHERE created >= '2008-01-01 00:00:00' AND created < '2010-01-01 00:00:00' 
+    ORDER BY cvenum_id, issue desc;
 ```
