@@ -42,5 +42,5 @@ FROM code_reviews
      INNER JOIN commits AS missed_commits ON missed_commits.commit_hash = missed_commit_filepaths.commit_hash AND missed_commits.created_at > (fix_commits.created_at - interval '1 year') AND missed_commits.created_at < fix_commits.created_at
      INNER JOIN code_reviews AS missed_code_reviews ON missed_code_reviews.commit_hash = missed_commits.commit_hash
      INNER JOIN participants ON participants.issue = missed_code_reviews.issue
-WHERE participants.dev_id = 1 AND missed_code_reviews.created >= '2008-09-01 00:00:00' AND missed_code_reviews.created < '2010-01-26 00:00:00' ORDER BY code_reviews_cvenums.cvenum_id, missed_code_reviews.issue, participants.dev_id;
+WHERE missed_code_reviews.created >= '" + earlyBoundary + "' AND missed_code_reviews.created < '" + lateBoundary + "' ORDER BY code_reviews_cvenums.cvenum_id, missed_code_reviews.issue, participants.dev_id;
 ```
