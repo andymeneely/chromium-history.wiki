@@ -9,7 +9,7 @@ Blog Entries for CREU - Fall 2015 and Spring 2016
 * 03/30/2016 - Samantha
 * 03/23/2016 - Nathan
 * 03/16/2016 - Kayla
-* 03/09/2016 - [Verifying Complete](https://github.com/andymeneely/chromium-history/wiki/Veryifying-Complete) Samantha
+* 03/09/2016 - [Verify Completion](https://github.com/andymeneely/chromium-history/wiki/Veryifying-Complete) Samantha
 * 03/02/2016 - [Playing with the Z-Score](https://github.com/andymeneely/chromium-history/wiki/Playing-with-the-Z-Score) Nathan
 * 02/24/2016 - [Further Investigation](https://github.com/andymeneely/chromium-history/wiki/Further-Investigation) Kayla
 * 02/17/2016 - [Veryify & Expand](https://github.com/andymeneely/chromium-history/wiki/Verify-&-Expand) Samantha
