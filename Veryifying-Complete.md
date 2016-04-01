@@ -7,8 +7,7 @@ My primary goal this week is still verification. We have expanded the table to i
 * perc_missed_vuln - description: the percentage of my participations in this period (~1yr) that included a file involved in a vulnerability fix in the next year.
 
 I have verified the first four. 
-```
-sql
+```sql
 SELECT cvenum_id, issue, owner_id, created FROM code_reviews 
 INNER JOIN code_reviews_cvenums ON code_reviews.issue = code_reviews_cvenums.code_review_id 
 WHERE created >= '" + earlyBoundary + "' AND created < '" + lateBoundary + "' 
