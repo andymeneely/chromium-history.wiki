@@ -13,9 +13,9 @@ Blog Entries for CREU - Fall 2015 and Spring 2016
 * 03/02/2016 - [Playing with the Z-Score](https://github.com/andymeneely/chromium-history/wiki/Playing-with-the-Z-Score) Nathan
 * 02/24/2016 - [Further Investigation](https://github.com/andymeneely/chromium-history/wiki/Further-Investigation) Kayla
 * 02/17/2016 - [Veryify & Expand](https://github.com/andymeneely/chromium-history/wiki/Verify-&-Expand) Samantha
-* 2/10/2016 - [Back-from-Break Hacking](https://github.com/andymeneely/chromium-history/wiki/Back-from-Break-Hacking) - Kayla
-* 2/01/2016 - [Post Break Update](https://github.com/andymeneely/chromium-history/wiki/Post-Break-Update) - Samantha
-* 2/01/2016 - [Nathan Evans](https://github.com/andymeneely/chromium-history/wiki/Nathan-Evans) - Nathan
+* 02/10/2016 - [Back-from-Break Hacking](https://github.com/andymeneely/chromium-history/wiki/Back-from-Break-Hacking) - Kayla
+* 02/01/2016 - [Post Break Update](https://github.com/andymeneely/chromium-history/wiki/Post-Break-Update) - Samantha
+* 02/01/2016 - [Nathan Evans](https://github.com/andymeneely/chromium-history/wiki/Nathan-Evans) - Nathan
 * 12/08/2015 - [Manual Investigation](https://github.com/andymeneely/chromium-history/wiki/Manual-Investigation) - Kayla 
 * 12/02/2015 - [New Correlation: RESULTS](https://github.com/andymeneely/chromium-history/wiki/New-Correlation-Results) -Samantha 
 * 11/24/2015 - [Brief pre-thanksgiving meeting](https://github.com/andymeneely/chromium-history/wiki/Brief-pre-thanksgiving-meeting) - Samantha
