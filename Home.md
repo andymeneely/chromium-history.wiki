@@ -6,7 +6,7 @@ Blog Entries for CREU - Fall 2015 and Spring 2016
 * 04/20/2016 - Samantha
 * 04/13/2016 - Nathan
 * 04/06/2016 - Kayla
-* 03/30/2016 - Samantha
+* 03/30/2016 - [Verify of Dev Snapshot table complete.](https://github.com/andymeneely/chromium-history/wiki/Verify-of-dev_snap-COMPLETE!-Investigating-moving-data-into-CR-table) Samantha
 * 03/23/2016 - [Looking for controversial reviews](https://github.com/andymeneely/chromium-history/wiki/Looking-for-controversial-code-reviews) Nathan
 * 03/16/2016 - [Understanding Spearman](https://github.com/andymeneely/chromium-history/wiki/Understanding-Spearman) Kayla
 * 03/09/2016 - [Verify Completion](https://github.com/andymeneely/chromium-history/wiki/Veryifying-Complete) Samantha
