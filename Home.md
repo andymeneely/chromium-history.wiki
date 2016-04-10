@@ -15,7 +15,7 @@ Blog Entries for CREU - Fall 2015 and Spring 2016
 * 02/17/2016 - [Veryify & Expand](https://github.com/andymeneely/chromium-history/wiki/Verify-&-Expand) Samantha
 * 02/10/2016 - [Back-from-Break Hacking](https://github.com/andymeneely/chromium-history/wiki/Back-from-Break-Hacking) - Kayla
 * 02/01/2016 - [Post Break Update](https://github.com/andymeneely/chromium-history/wiki/Post-Break-Update) - Samantha
-* 02/01/2016 - [Nathan Evans](https://github.com/andymeneely/chromium-history/wiki/Nathan-Evans) - Nathan
+* 02/01/2016 - [Introduction to Nathan Evans](https://github.com/andymeneely/chromium-history/wiki/Nathan-Evans) - Nathan
 * 12/08/2015 - [Manual Investigation](https://github.com/andymeneely/chromium-history/wiki/Manual-Investigation) - Kayla 
 * 12/02/2015 - [New Correlation: RESULTS](https://github.com/andymeneely/chromium-history/wiki/New-Correlation-Results) -Samantha 
 * 11/24/2015 - [Brief pre-thanksgiving meeting](https://github.com/andymeneely/chromium-history/wiki/Brief-pre-thanksgiving-meeting) - Samantha
@@ -24,7 +24,7 @@ Blog Entries for CREU - Fall 2015 and Spring 2016
 * 11/03/2015 - [New Correlations](https://github.com/andymeneely/chromium-history/wiki/New-Correlation) - Samantha
 * 10/22/2015 - [Correlation Exploration](https://github.com/andymeneely/chromium-history/wiki/Correlation-Exploration) - Samantha
 * 10/22/2015 - [The Refactor Challenge](https://github.com/andymeneely/chromium-history/wiki/The-Refactor-Challenge) - Kayla
-* 10/9/2015 - [Sheriffs and Centrality Update](https://github.com/andymeneely/chromium-history/wiki/Sheriffs-and-Centrality-Update) - Samantha
-* 10/9/2015 - [Getting to Know a Big Project](https://github.com/andymeneely/chromium-history/wiki/Getting-to-Know-a-Big-Project) - Kayla
-* 10/9/2015 - [Introduction to Kayla Nussbaum](https://github.com/andymeneely/chromium-history/wiki/Kayla-Nussbaum-Introduction) - Kayla
-* 10/9/2015 - [Introduction to Samantha Oxley](https://github.com/andymeneely/chromium-history/wiki/Samantha-Oxley-Introduction) - Samantha
+* 10/09/2015 - [Sheriffs and Centrality Update](https://github.com/andymeneely/chromium-history/wiki/Sheriffs-and-Centrality-Update) - Samantha
+* 10/09/2015 - [Getting to Know a Big Project](https://github.com/andymeneely/chromium-history/wiki/Getting-to-Know-a-Big-Project) - Kayla
+* 10/09/2015 - [Introduction to Kayla Nussbaum](https://github.com/andymeneely/chromium-history/wiki/Kayla-Nussbaum-Introduction) - Kayla
+* 10/09/2015 - [Introduction to Samantha Oxley](https://github.com/andymeneely/chromium-history/wiki/Samantha-Oxley-Introduction) - Samantha
