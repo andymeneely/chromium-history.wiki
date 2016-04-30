@@ -2,8 +2,7 @@ Working on moving data into the code_reviews table for a final round of analysis
 
 This week I generated a query to return the number of files in a code review that are fixed for a vulnerability in the next year.
 
-```
-sql
+```sql
 SELECT DISTINCT ON(cur_psf.filepath)
 cur_cr.issue, cur_ps.composite_patch_set_id, cur_psf.filepath, vuln_cr.issue, vuln_cve.cvenum_id, vuln_cf.filepath 
 FROM code_reviews AS cur_cr 
