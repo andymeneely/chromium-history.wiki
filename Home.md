@@ -2,7 +2,7 @@ Blog Entries for CREU - Fall 2015 and Spring 2016
 
 * 05/11/2016 - Samantha
 * 05/04/2016 - Nathan
-* 04/27/2016 - Kayla
+* 04/27/2016 - [Analysis Conclusions](https://github.com/andymeneely/chromium-history/wiki/Analysis-Conclusions) Kayla
 * 04/20/2016 - [New Code Review Metrics](https://github.com/andymeneely/chromium-history/wiki/New-Code-Review-Metrics) Samantha
 * 04/13/2016 - [Review Controversy Continued](https://github.com/andymeneely/chromium-history/wiki/Review-Controversy-Continued) Nathan
 * 04/06/2016 - [Correlation Results](https://github.com/andymeneely/chromium-history/wiki/Correlation-Results) Kayla
