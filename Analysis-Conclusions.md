@@ -1,3 +1,2 @@
-This week was a rather busy research week for all of us. Samantha and I created a new issue last week and have working on given tasks for that issue. 
+This week was a rather busy research week for all of us. Samantha and I created a [new issue](https://github.com/andymeneely/chromium-history/issues/247) last week and have working on given tasks for that issue. We started by adding new code metrics vuln_missed and vuln_misses that we can run against our other metrics per developer. I created a file `cr_analysis_results.rb` to run new correlations on these metrics along with the metrics that Sam pulled and joined from our `developer_snapshots` table to our `code_reviews` table.
 
-*TBC*
